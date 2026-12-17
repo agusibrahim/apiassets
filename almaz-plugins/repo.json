@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "repo_name": "Almaz Lab Plugin Repo",
+  "repo_subtitle": "Repositori plugin resmi Wuling Almaz Lab",
+  "updated_at": "2026-12-17T20:25:00+07:00",
+  "plugins": [
+    {
+      "id": "com.almaz.dvr",
+      "package_name": "com.almaz.dvr",
+      "name": "Mini DVR",
+      "tagline": "Dashcam kamera bawaan 360 & telemetri GPS",
+      "description": "Rekam kamera bawaan depan, belakang, kiri, kanan, atau quad ke MP4 lengkap dengan telemetri GPS & kecepatan, tombol rekam cepat di tombol stir (SrcView), indikator REC di StatusBar, serta player video HUD bawaan.",
+      "version_name": "1.0.0-exp",
+      "version_code": 1,
+      "min_host_api": 1,
+      "author": "Almaz Lab",
+      "category": "Kamera & Keamanan",
+      "icon": "camera",
+      "accent_color": "#FF4D5E",
+      "size_bytes": 229941,
+      "sha256": "c2db8b5f6bf9801e7eeef55bddcdb80779bf210b2a44b7c47535d5743006016a",
+      "apk_url": "apks/AlmazMiniDvr.apk",
+      "changelog": "Rilis awal Mini DVR: rekam kamera bawaan, tombol stir SrcView, statusbar REC, player HUD telemetri, dan proteksi storage 1 GB."
+    },
+    {
+      "id": "com.almaz.remote",
+      "package_name": "com.almaz.remote",
+      "name": "Almaz Remote Hub",
+      "tagline": "Kelola headunit dari browser HP via Wi-Fi",
+      "description": "Server web lokal ringan untuk mengelola Musik Lokal, ganti wallpaper Launcher, tonton & unduh rekaman Mini DVR, serta pasang/hapus APK plugin langsung dari browser HP tanpa aplikasi tambahan.",
+      "version_name": "1.0.0-exp",
+      "version_code": 1,
+      "min_host_api": 1,
+      "author": "Almaz Lab",
+      "category": "Konektivitas & Utilitas",
+      "icon": "wifi",
+      "accent_color": "#34D399",
+      "size_bytes": 94846,
+      "sha256": "73fc1998e3f4e534edac24dfa3ed04f51518d72237cd16d8cb24c02d9098aa8a",
+      "apk_url": "apks/AlmazRemoteHub.apk",
+      "changelog": "Rilis awal Almaz Remote Hub: manajemen Musik Lokal, Wallpaper Launcher, Galeri Mini DVR, dan Plugin via browser HP."
+    }
+  ]
+}
