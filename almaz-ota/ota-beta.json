@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "release_version": "1.0.11-beta1",
+  "release_seq": 2026121822,
+  "published_at": "2026-12-18T22:47:10Z",
+  "min_launcher_vc": 25,
+  "changelog": [
+    "Kartu Pembaruan Online dapat diketuk di seluruh area kartu",
+    "Menampilkan tanggal rilis pada rincian pembaruan",
+    "Verifikasi eksekusi skrip konfigurasi otomatis pasca-pembaruan"
+  ],
+  "modules": {
+    "launcher": {
+      "version_code": 29,
+      "version_name": "2.0.11",
+      "variants": {
+        "2021": {
+          "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/launcher-2021.apk",
+          "size": 73243258,
+          "sha256": "eb4ad533b7f0f4e3d228220498dc0533bb3bc915118a7be59e564e25f5a81cda"
+        },
+        "2023": {
+          "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/launcher-2023.apk",
+          "size": 41488732,
+          "sha256": "bc76d4eed6bc05684eff49161fc1798b8eb190219d8c8a62b4ae9ba1f17eb2b9"
+        },
+        "202srmy": {
+          "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/launcher-202srmy.apk",
+          "size": 42517011,
+          "sha256": "6253d93147701ad9a7d561126f7b3325eef269fd676c7caa11247e98506178d8"
+        },
+        "202srhevmy": {
+          "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/launcher-202srhevmy.apk",
+          "size": 36452287,
+          "sha256": "3897a6a4e7b96c92d97aed95bf3cba7f023672cb92005e320639e58cbac11514"
+        }
+      }
+    },
+    "ohu": {
+      "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/open-headunit.apk",
+      "size": 17850856,
+      "sha256": "03de51396a6938ed47d8156d5c7c9e5fa93f3618a4169ca4d4e1d59c639b778c",
+      "version_code": 133,
+      "version_name": "4.2.0-almaz"
+    },
+    "mirror": {
+      "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/phone-mirror.apk",
+      "size": 3367183,
+      "sha256": "b26479f5c7db16f90bc64e761e97012c525483baee98c51995d6aa30fea1c852",
+      "version_code": 2,
+      "version_name": "1.1.0"
+    }
+  },
+  "scripts": {
+    "script_version": 1,
+    "pre_install": null,
+    "post_install": {
+      "url": "https://github.com/agusibrahim/apiassets/releases/download/ota-beta-1.0.11-beta1/post_install.sh",
+      "size": 415,
+      "sha256": "9aef4dfe808dfd3d8083b385f39ffb6fc56d4003ce55de596c653f72ba087abd",
+      "timeout_sec": 60,
+      "required": false
+    }
+  }
+}
