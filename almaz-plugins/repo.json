@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repo_name": "Plugin Repo",
   "repo_subtitle": "Daftar plugin Almaz Lab",
-  "updated_at": "2026-12-18T08:18:00+07:00",
+  "updated_at": "2026-12-20T08:55:21+07:00",
   "plugins": [
     {
       "id": "com.almaz.dvr",
@@ -28,17 +28,17 @@
       "name": "Almaz Remote Hub",
       "tagline": "Kelola headunit dari browser HP lewat Wi-Fi",
       "description": "Kelola Musik Lokal, ganti wallpaper, tonton & unduh rekaman Mini DVR, serta pasang plugin langsung dari browser HP lewat Wi-Fi tanpa perlu instal aplikasi di HP.",
-      "version_name": "1.0.1",
-      "version_code": 2,
+      "version_name": "1.0.2",
+      "version_code": 3,
       "min_host_api": 1,
       "author": "Almaz Lab",
       "category": "Konektivitas",
       "icon": "wifi",
       "accent_color": "#34D399",
-      "size_bytes": 103038,
-      "sha256": "147bfe27696e4b015ac35cb86722d5203075d0fdbed7d60920af587f4cb34b3c",
+      "size_bytes": 111230,
+      "sha256": "e29b7121622446389727b1993cf1260b969734c3962fc3654baac72c71632866",
       "apk_url": "apks/AlmazRemoteHub.apk",
-      "changelog": "Percepatan drastis loading halaman & unduh video DVR lewat Wi-Fi, menjaga Wi-Fi tetap kencang saat transfer, dan perbaikan pasang plugin jarak jauh."
+      "changelog": "Tambahkan QR Code yang bisa langsung di-scan dari kamera HP untuk membuka Almaz Remote Hub (mendukung tampilan QR layar penuh dan inline di Almaz Lab)."
     }
   ]
 }
